@@ -1,12 +1,84 @@
-# React + Vite
+🍽️ React Recipe App (Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive Recipe Application built with React (Vite).
+This app allows users to browse, search, and view detailed recipes with ingredients, steps, and images — all in a clean, user-friendly interface.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🔍 Recipe Search — Search recipes by name or ingredients.
 
-## Expanding the ESLint configuration
+📋 Recipe Details — View ingredients, steps, and cooking instructions.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🖼️ Recipe Images — Each recipe comes with an image for easy recognition.
+
+🎨 Responsive Design — Works smoothly on mobile, tablet, and desktop.
+
+⚡ Fast Performance — Built with Vite and React for a lightning-fast experience.
+
+🧩 Reusable Components — Clean React component structure for easy expansion.
+
+🧠 Tech Stack
+
+⚛️ React (Vite) — Frontend framework
+
+🎨 CSS / Tailwind CSS (optional) — Styling
+
+📦 Fetch API / Axios — To fetch recipe data from API or local JSON
+
+⚙️ React Router DOM — For navigation between recipe pages
+
+⚙️ Setup & Installation
+
+Clone the repository
+
+git clone https://github.com/yourusername/recipe-app.git
+
+
+Navigate into the project
+
+cd recipe-app
+
+
+Install dependencies
+
+npm install
+
+
+Start the development server
+
+npm run dev
+
+
+Open in your browser
+
+http://localhost:5173/
+
+🗝️ How It Works
+
+Users can browse or search for recipes by name or ingredients.
+
+Clicking a recipe opens a detailed view with ingredients, steps, and images.
+
+The UI dynamically updates based on user search and selected recipe.
+
+🧩 Folder Structure
+recipe-app/
+├── src/
+│   ├── components/
+│   │   ├── RecipeCard.jsx
+│   │   ├── RecipeList.jsx
+│   │   └── SearchBar.jsx
+│   ├── pages/
+│   │   └── RecipeDetail.jsx
+│   ├── App.jsx
+│   ├── main.jsx
+│   ├── App.css
+│   └── assets/
+├── package.json
+└── README.md
+
+
+
+👨‍💻 Author
+
+Pavan Phanindra
